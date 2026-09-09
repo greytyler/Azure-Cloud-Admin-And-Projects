@@ -38,7 +38,7 @@ Explore project folders for examples and templates.
 Follow documentation in each project directory for setup steps.
 
 🧠 Learning Focus
-This repository complements Microsoft Learn and Azure Administrator Associate (AZ‑104) preparation.
+This repository complements Microsoft Learn and Azure Administrator Associate (AZ‑104) and SC-500 preparation.
 It’s designed for learners who want to apply theory through practice — deploying, securing, and monitoring Azure workloads.
 
 🤝 Contributing
